@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #121212;
+  color: #fff;
+}
+.container {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+.slots {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.slot {
+  background: #1e1e1e;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+.controls {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+}
+button {
+  padding: 10px 20px;
+  background: #3a3fa3;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #5761d6;
+}
+.metrics {
+  margin-top: 20px;
+}
